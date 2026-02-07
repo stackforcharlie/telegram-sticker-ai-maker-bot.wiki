@@ -38,3 +38,6 @@ Pay with **Telegram Stars** to unlock the pack, then add it to Telegram with one
 ## Try It in Telegram
 
 You can do this with **[AI Sticker Maker](https://t.me/StickerAIMakerBot)**. Open the link in Telegram and send `/start` to create your first pack.
+
+[Back to AI Sticker Maker](README.md)
+
